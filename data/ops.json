@@ -2,7 +2,7 @@
   "meta": {
     "company": "아테즈 (ATTEZE)",
     "workspace": "테즈",
-    "generated_at": "2026-12-18T04:59:09+09:00",
+    "generated_at": "2026-12-18T08:30:17+09:00",
     "source": "슬랙 API 자동 수집 · 최근 30일 · ops.base.json 병합",
     "notes": "최근 72시간 안에 발언이 있으면 '연결됨'으로 표시합니다. 조직·칸반 내용은 ops.base.json 에서 수정하세요."
   },
@@ -1011,19 +1011,6 @@
       "when": "12-16 04:00",
       "day": "2026-12-16",
       "ts": 1797361200
-    },
-    {
-      "tool": "telegram",
-      "summary": "자비스 기억 동기화 (2026-12-03)",
-      "detail": "자비스",
-      "brief": "사고차량 번호: 177-?-5108 (중간 숫자 불명확 — 아직 미해결)",
-      "where": "2026-12-03.md",
-      "result": "",
-      "tag": "",
-      "session": "",
-      "when": "12-04 04:00",
-      "day": "2026-12-04",
-      "ts": 1796324400
     }
   ],
   "pipeline_internal": {
@@ -1274,10 +1261,10 @@
       "hermes": false,
       "slack": true
     },
-    "updated_at": "2026-12-18T04:59:09+09:00"
+    "updated_at": "2026-12-18T08:30:17+09:00"
   },
   "alert_status": {
-    "checked_at": "2026-12-18T04:59:09+09:00",
+    "checked_at": "2026-12-18T08:30:17+09:00",
     "attempted": 0,
     "sent": 0,
     "failed": 0,
